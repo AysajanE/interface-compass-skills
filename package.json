@@ -1,0 +1,35 @@
+{
+  "name": "interface-compass-skills",
+  "version": "0.1.0",
+  "description": "Portable agent skills for deliberate, production-minded frontend design.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thanhaq/interface-compass-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thanhaq/interface-compass-skills/issues"
+  },
+  "homepage": "https://github.com/thanhaq/interface-compass-skills#readme",
+  "keywords": [
+    "agent-skills",
+    "frontend",
+    "design-system",
+    "ui",
+    "codex",
+    "claude",
+    "cursor"
+  ],
+  "scripts": {
+    "build": "node scripts/build-skill-index.mjs",
+    "index": "node scripts/build-skill-index.mjs",
+    "lint": "node scripts/validate-skills.mjs",
+    "test": "node scripts/validate-skills.mjs",
+    "validate": "node scripts/validate-skills.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
