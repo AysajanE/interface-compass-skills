@@ -50,7 +50,7 @@ function parseFrontmatter(file) {
 
 function walk(dir, collected = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if ([".git", "node_modules", "dist", "coverage"].includes(entry.name)) continue;
+    if ([".git", ".tools", "node_modules", "dist", "coverage"].includes(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full, collected);
     if (entry.isFile()) collected.push(full);

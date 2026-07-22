@@ -1,0 +1,28 @@
+name: Skill request
+description: Suggest a new skill, reference, or script for the pack.
+title: "[Request]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What frontend workflow should this help an AI agent handle better?
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example prompts
+      description: Add one to three realistic prompts where this would trigger.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Desired output
+      description: What should the agent produce or check?
+    validations:
+      required: false
+

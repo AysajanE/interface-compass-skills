@@ -1,0 +1,18 @@
+title: "[Idea] "
+labels:
+  - ideas
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would make Interface Compass more useful?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add prompts, screenshots, workflows, or examples if you have them.
+    validations:
+      required: false

@@ -1,0 +1,42 @@
+name: Skill feedback
+description: Share where a skill helped, failed, or felt too generic.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - brief-to-interface
+        - design-system-starter
+        - reference-to-implementation
+        - motion-and-interaction
+        - product-surface-copy
+        - interface-quality-audit
+        - shipshape-frontend
+        - whole pack
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt or task
+      description: Paste the prompt, brief, or UI problem you tried.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: What was useful, weak, generic, missing, or surprising?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have made it better?
+    validations:
+      required: false
+
