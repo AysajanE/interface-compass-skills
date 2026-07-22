@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interface Compass - Frontend Design Skills for AI Agents</title>
+    <meta
+      name="description"
+      content="A portable skill pack that helps AI coding agents build more deliberate frontend interfaces."
+    >
+    <meta property="og:title" content="Interface Compass">
+    <meta
+      property="og:description"
+      content="Frontend design skills for AI agents: briefs, systems, audits, motion, copy, and ship checks."
+    >
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://thanhaq.github.io/interface-compass-skills/assets/interface-compass-workflow.svg">
+    <link rel="stylesheet" href="assets/site.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Interface Compass home">
+        <span class="brand-mark" aria-hidden="true">IC</span>
+        <span>Interface Compass</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#skills">Skills</a>
+        <a href="#proof">Proof</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/thanhaq/interface-compass-skills">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="console-section" aria-labelledby="console-title">
+        <div class="console-copy">
+          <p class="eyebrow">Portable skill pack for AI coding agents</p>
+          <h1 id="console-title">Give your agent a frontend design loop.</h1>
+          <p class="lede">
+            Interface Compass turns rough briefs, screenshots, and existing screens into product-specific UI direction,
+            design-system decisions, audit findings, and release checks.
+          </p>
+          <div class="hero-actions" id="install">
+            <a class="button primary" href="https://github.com/thanhaq/interface-compass-skills">View on GitHub</a>
+            <button class="button secondary" type="button" data-copy="npx skills add https://github.com/thanhaq/interface-compass-skills">
+              Copy install
+            </button>
+          </div>
+          <p class="install-line">
+            <code>npx skills add https://github.com/thanhaq/interface-compass-skills</code>
+          </p>
+        </div>
+
+        <div class="skill-console" aria-label="Interactive skill preview">
+          <div class="skill-tabs" role="tablist" aria-label="Skill examples">
+            <button class="skill-tab active" type="button" role="tab" aria-selected="true" data-skill="brief">
+              Brief
+            </button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="audit">
+              Audit
+            </button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="ship">
+              Ship
+            </button>
+          </div>
+          <div class="console-window">
+            <p class="window-label" id="preview-label">Prompt</p>
+            <pre id="prompt-preview">Use $brief-to-interface to turn this idea into a first-screen UI direction:
+A calm dashboard for a small architecture studio to track proposals, site visits, deadlines, and references.</pre>
+            <p class="window-label">Expected shape</p>
+            <pre id="result-preview">Product intent:
+Help the studio see the next proposal risk and the evidence needed to move work forward.
+
+First viewport:
+Deadline rail, active proposal board, and evidence drawer.
+
+Acceptance checks:
+The next deadline is visible without scrolling.
+Cards stay stable when status labels change.
+Keyboard users can open a proposal and add a note.</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow-band" aria-label="Workflow">
+        <img src="assets/interface-compass-workflow.svg" alt="Workflow from brief to system, reference, motion, audit, and ship.">
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Seven focused skills</p>
+          <h2 id="skills-title">Use one skill, or run the full loop.</h2>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <h3>Brief to Interface</h3>
+            <p>Turn a product idea into screen strategy, visual direction, and acceptance checks.</p>
+          </article>
+          <article>
+            <h3>Design System Starter</h3>
+            <p>Create practical tokens, component contracts, state rules, and migration steps.</p>
+          </article>
+          <article>
+            <h3>Reference to Implementation</h3>
+            <p>Translate screenshots and references into implementation choices without copying protected assets.</p>
+          </article>
+          <article>
+            <h3>Motion and Interaction</h3>
+            <p>Add purposeful hover, focus, loading, transition, and reduced-motion behavior.</p>
+          </article>
+          <article>
+            <h3>Product Surface Copy</h3>
+            <p>Improve labels, empty states, errors, success messages, and settings descriptions.</p>
+          </article>
+          <article>
+            <h3>Interface Quality Audit</h3>
+            <p>Find UI debt and return prioritized fixes grounded in evidence and verification steps.</p>
+          </article>
+          <article>
+            <h3>Shipshape Frontend</h3>
+            <p>Run a final responsive, accessibility, content-fit, and state coverage pass before release.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof-section" id="proof" aria-labelledby="proof-title">
+        <div>
+          <p class="eyebrow">Evaluation friendly</p>
+          <h2 id="proof-title">Built so people can judge it quickly.</h2>
+          <p>
+            The repo includes validation, CI, release notes, examples, issue templates, and a discussion thread for real
+            prompt reports. It is meant to be tested in public rather than hidden behind a vague claim.
+          </p>
+        </div>
+        <div class="proof-list">
+          <a href="https://github.com/thanhaq/interface-compass-skills/blob/main/docs/showcase.md">Showcase examples</a>
+          <a href="https://github.com/thanhaq/interface-compass-skills/blob/main/docs/promotion-kit.md">Promotion kit</a>
+          <a href="https://github.com/thanhaq/interface-compass-skills/discussions/1">Feedback discussion</a>
+          <a href="https://github.com/thanhaq/interface-compass-skills/releases/tag/v0.1.0">v0.1.0 release</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>MIT licensed.</span>
+      <a href="https://github.com/thanhaq/interface-compass-skills/issues/new/choose">Send feedback</a>
+    </footer>
+
+    <script src="assets/site.js"></script>
+  </body>
+</html>

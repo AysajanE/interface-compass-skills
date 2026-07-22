@@ -25,6 +25,9 @@ It helps agents:
 Repo:
 https://github.com/thanhaq/interface-compass-skills
 
+Landing page:
+https://thanhaq.github.io/interface-compass-skills/
+
 Feedback welcome, especially real prompts where the skills help or fail.
 ```
 
@@ -35,4 +38,3 @@ Feedback welcome, especially real prompts where the skills help or fail.
 - Frontend engineering groups.
 - Design engineering discussions.
 - Personal blog or portfolio.
-

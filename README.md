@@ -8,6 +8,8 @@ Portable agent skills for deliberate, production-minded frontend design.
 
 Interface Compass helps AI coding agents turn rough briefs, screenshots, and existing interfaces into sharper product surfaces. It gives your agent a repeatable design workflow: clarify the product, create a small design system, translate references safely, refine motion and copy, audit quality, then run a release pass.
 
+[Live landing page](https://thanhaq.github.io/interface-compass-skills/) | [Feedback discussion](https://github.com/thanhaq/interface-compass-skills/discussions/1) | [v0.1.0 release](https://github.com/thanhaq/interface-compass-skills/releases/tag/v0.1.0)
+
 ![Interface Compass workflow](docs/assets/interface-compass-workflow.svg)
 
 ## Why People Use It

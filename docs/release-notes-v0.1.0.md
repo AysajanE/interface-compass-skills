@@ -26,3 +26,6 @@ Initial public release.
 npx skills add https://github.com/thanhaq/interface-compass-skills
 ```
 
+Landing page:
+
+https://thanhaq.github.io/interface-compass-skills/
