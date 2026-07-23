@@ -93,3 +93,68 @@ Why it helps:
 - Unverified items stay visible instead of being hand-waved.
 - Release polish becomes a repeatable habit.
 
+## 4. Forward Test: Incident Escalation Form
+
+This forward test used the same realistic prompt for two planning passes. The
+baseline pass received no Interface Compass instructions; the second pass
+explicitly used `$brief-to-interface`. The comparison was made before
+implementation so it measures planning decisions rather than coding speed.
+
+Prompt:
+
+```text
+Add an escalation form to an incident-management dashboard. An on-call lead
+must choose a severity, owner, and responders, write a summary, and submit it
+from desktop or mobile.
+```
+
+### Without Interface Compass
+
+The baseline proposed a centered modal, a two-column desktop form that stacks
+on mobile, required-field validation, a submit button, and a success toast. It
+named the controls but did not decide which incident context must stay visible,
+how keyboard focus should behave, or how a user recovers from a failed submit.
+Its acceptance criterion was only that the form "works on desktop and mobile."
+
+### With $brief-to-interface
+
+The skill reframed the task as a compact Guided Flow under time pressure. It
+identified the escalation record as the core artifact and kept the incident
+title, current status, and elapsed time visible above the form. Severity and
+owner came first, responders used a searchable multi-select, and the summary
+followed with a short operational prompt instead of placeholder-only guidance.
+On narrow screens the fields became one column and the submit action remained
+reachable without covering validation messages.
+
+It also produced observable checks:
+
+- At 1366 by 768, incident identity, severity, owner, and the primary action are
+  visible without scrolling.
+- Tab order follows the visual order, focus moves to the error summary after an
+  invalid submit, and every error is associated with its field.
+- A failed request preserves every entered value and offers a retry action.
+- At 320 CSS pixels wide, no field or action causes horizontal scrolling.
+
+### What Improved
+
+- **Specificity and layout:** the second pass established an information
+  hierarchy around incident context instead of merely choosing a modal and
+  breakpoints.
+- **Accessibility:** keyboard flow, focus recovery, field-error association,
+  and a measurable narrow-screen check became part of acceptance.
+- **State handling:** loading, failure, retry, and value preservation were
+  explicit rather than left for implementation.
+- **Verification:** "responsive" became four browser-checkable outcomes.
+
+### Limitations
+
+- The skill could not resolve who may escalate or which severity transitions
+  are allowed; the prompt missed permissions and policy context, so those
+  questions still require a product decision.
+- Its required visual-system and multi-breakpoint notes felt stricter than this
+  single-form task needed.
+- Voice guidance improved the summary prompt, but the skill was too vague to
+  produce final labels, helper text, and error copy. A follow-up with
+  `$product-surface-copy` would still be useful.
+- It suggested focus, loading, and error behavior, but did not name assistive
+  technology or browser targets for release testing.
